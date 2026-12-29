@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free Flipkart, Meesho and Myntra Profit Calculator | YAE Digital</title>
+<meta name="description" content="Free profit calculator for Flipkart, Meesho and Myntra sellers. See profit per order after returns, break-even price and break-even ad spend, with GST handled properly. Runs in your browser.">
+<link rel="canonical" href="https://yaedigital.com/tools/marketplace-profit-calculator/index.html">
+<meta property="og:title" content="Free Flipkart, Meesho and Myntra Profit Calculator | YAE Digital">
+<meta property="og:description" content="Free profit calculator for Flipkart, Meesho and Myntra sellers. See profit per order after returns, break-even price and break-even ad spend, with GST handled properly. Runs in your browser.">
+<meta property="og:url" content="https://yaedigital.com/tools/marketplace-profit-calculator/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css"><link rel="stylesheet" href="/css/fx.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">Marketplace Profit Calculator</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your numbers never leave your browser</span>
+  </div>
+
+  <section class="intro">
+    <h1>See what each order really leaves you on Flipkart, Meesho or Myntra.</h1>
+    <p>Type your price, the charges on your own settlement report, your costs and your return rate. You get profit per order after returns, the price where you break even, and how much you can spend on ads.</p>
+    <p class="fine">Planning figures, not live account rates or tax advice.</p>
+  </section>
+
+  <div class="work">
+    <form class="inputs" id="inputs" autocomplete="off" aria-label="Order details">
+      <div class="live-bar" aria-hidden="true"><span>Profit per order sold <b id="live-profit"></b></span><span>Margin <b id="live-margin"></b></span></div>
+      <p class="example-note" id="example-note">Every field starts empty because the charges must be your own. <button type="button" class="linkish" id="load-example">Try a fictional example</button></p>
+
+      <fieldset>
+        <legend>Marketplace</legend>
+        <div class="segmented" role="group" aria-label="Marketplace">
+          <button type="button" class="segment" data-market="flipkart" aria-pressed="true">Flipkart</button>
+          <button type="button" class="segment" data-market="meesho" aria-pressed="false">Meesho</button>
+          <button type="button" class="segment" data-market="myntra" aria-pressed="false">Myntra</button>
+        </div>
+        <p class="hint">The picker only changes the reminder below and the example. It changes no rates, because there are none built in. Match every charge below to your own settlement report.</p>
+        <p class="hint market-hint" id="hint-flipkart">Flipkart: copy each charge from your payment report. Leave any line you are not charged at 0.</p>
+        <p class="hint market-hint" id="hint-meesho" hidden>Meesho: if your scheme shows no commission, type 0.</p>
+        <p class="hint market-hint" id="hint-myntra" hidden>Myntra: leave any line you are not charged at 0. Check whether commission is worked on the price with or without GST.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your price</legend>
+        <div class="fields">
+          <label class="field" for="price"><span>Selling price</span><span class="entry"><i>₹</i><input id="price" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="gstPercent"><span>GST rate on the product</span><span class="entry"><input id="gstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Marketplace charges per order, before GST on charges</legend>
+        <p class="hint">Pick % or ₹ for each charge. For a percentage, pick which price your report works it on.</p>
+        <div class="fee-list">
+          <div class="fee">
+            <label for="commissionValue" class="fee-name">Commission</label>
+            <span class="entry"><input id="commissionValue" type="number" min="0" step="any" inputmode="decimal"></span>
+            <select id="commissionMode" aria-label="Commission unit"><option value="percent">%</option><option value="amount">₹</option></select>
+            <select id="commissionBase" aria-label="Commission is worked on"><option value="net">on price without GST</option><option value="gross">on price with GST</option></select>
+          </div>
+          <div class="fee">
+            <label for="fixedFee" class="fee-name">Fixed or closing fee</label>
+            <span class="entry"><i>₹</i><input id="fixedFee" type="number" min="0" step="any" inputmode="decimal"></span>
+          </div>
+          <div class="fee">
+            <label for="collectionValue" class="fee-name">Collection or payment fee</label>
+            <span class="entry"><input id="collectionValue" type="number" min="0" step="any" inputmode="decimal"></span>
+            <select id="collectionMode" aria-label="Collection fee unit"><option value="percent">%</option><option value="amount">₹</option></select>
+            <select id="collectionBase" aria-label="Collection fee is worked on"><option value="net">on price without GST</option><option value="gross">on price with GST</option></select>
+          </div>
+          <div class="fee">
+            <label for="shippingFee" class="fee-name">Shipping or logistics fee</label>
+            <span class="entry"><i>₹</i><input id="shippingFee" type="number" min="0" step="any" inputmode="decimal"></span>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your costs per order</legend>
+        <div class="fields three">
+          <label class="field" for="productCost"><span>Product cost</span><span class="entry"><i>₹</i><input id="productCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="packaging"><span>Packaging</span><span class="entry"><i>₹</i><input id="packaging" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="inbound"><span>Inbound</span><span class="entry"><i>₹</i><input id="inbound" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Returns and RTO</legend>
+        <p class="hint">One rate covers customer returns and RTO (returns to origin) together.</p>
+        <div class="fields three">
+          <label class="field" for="returnPercent"><span>Return rate</span><span class="entry"><input id="returnPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="resalePercent"><span>Can be resold</span><span class="entry"><input id="resalePercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="returnShipping"><span>Shipping per return</span><span class="entry"><i>₹</i><input id="returnShipping" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+        <div class="fields">
+          <label class="field" for="otherReturnFees"><span>Other charges not refunded per return</span><span class="entry"><i>₹</i><input id="otherReturnFees" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ads and goals</legend>
+        <div class="fields">
+          <label class="field" for="adSpend"><span>Ad spend per order</span><span class="entry"><i>₹</i><input id="adSpend" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="targetMarginPercent"><span>Target margin</span><span class="entry"><input id="targetMarginPercent" type="number" min="0" max="99" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </fieldset>
+
+      <details class="settings" id="settings">
+        <summary>GST settings</summary>
+        <div class="settings-body">
+          <p class="hint"><b>How GST is counted:</b> if you charge GST, sales are taken without GST, and GST is added on the marketplace's charges.</p>
+          <label class="check" for="chargeGst"><input id="chargeGst" type="checkbox"><span><b>I charge GST (GST-registered).</b> Turn this off if you are not registered: the selling price is then your whole sale value.</span></label>
+          <label class="check" for="priceIncludesGst"><input id="priceIncludesGst" type="checkbox"><span><b>My selling price includes GST.</b> Turn this off if the price you typed is before GST.</span></label>
+          <label class="check" for="claimCredit"><input id="claimCredit" type="checkbox"><span><b>I claim GST credit on the marketplace's charges.</b> Turn this off and every charge rises by the rate below.</span></label>
+          <label class="field" for="feeGstPercent"><span>GST on the marketplace's charges</span><span class="entry"><input id="feeGstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </details>
+    </form>
+
+    <div class="results" aria-live="polite">
+      <section class="headline" aria-labelledby="headline-title">
+        <h2 id="headline-title" class="headline-title"></h2>
+        <div class="big-numbers">
+          <div>
+            <span class="label">Profit per order sold</span>
+            <span class="big" id="profit-sold"></span>
+            <span class="note" id="profit-sold-note"></span>
+          </div>
+          <div>
+            <span class="label">Profit per delivered order</span>
+            <span class="big" id="profit-delivered"></span>
+            <span class="note" id="margin-note"></span>
+          </div>
+        </div>
+        <a class="button primary jump" href="#inputs">Enter your numbers</a>
+      </section>
+
+      <dl class="stats">
+        <div><dt>Margin on price</dt><dd id="margin"></dd><dd class="note">Profit per order sold, over price without GST</dd></div>
+        <div><dt>Break-even price</dt><dd id="break-even-price"></dd><dd class="note" id="break-even-note"></dd></div>
+        <div><dt>Price for target margin</dt><dd id="target-price"></dd><dd class="note" id="target-note"></dd></div>
+        <div><dt>Break-even ad spend</dt><dd id="break-even-ad"></dd><dd class="note">Per order sold, for zero profit</dd></div>
+        <div><dt>Profit after ads</dt><dd id="profit-after"></dd><dd class="note" id="ad-note"></dd></div>
+        <div><dt>Loss on each return</dt><dd id="return-loss"></dd><dd class="note">Charges, stock lost, packaging, inbound</dd></div>
+      </dl>
+
+      <section aria-labelledby="flow-title">
+        <h2 id="flow-title">Where one delivered order goes</h2>
+        <p class="note">Per delivered order, before returns are averaged in.</p>
+        <div class="table-wrap">
+          <table class="data" id="breakdown">
+            <caption class="visually-hidden">Breakdown of one delivered order</caption>
+            <thead><tr><th scope="col" class="plain">Line</th><th scope="col" class="num plain">Rupees</th></tr></thead>
+            <tbody id="breakdown-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want us to fix this?</h2>
+    <p>YAE Digital will go through your marketplace account with you and show where margin is leaking. The audit is free.</p>
+    <a class="button" href="https://wa.me/919185028110?text=Hi%2C%20I%20used%20the%20Marketplace%20Profit%20Calculator%20on%20yaedigital.com%20and%20want%20a%20free%20audit" target="_blank" rel="noopener">Get a free audit on WhatsApp</a>
+  </section>
+
+  <section class="notes" aria-labelledby="method-title">
+    <div>
+      <h2 id="method-title">How we worked this out</h2>
+      <ul>
+        <li><b>Price without GST</b> = selling price &divide; (1 + GST rate), if you charge GST and your price includes it. If you charge GST and your price is before GST, or you do not charge GST, it is the price as typed. <b>Price with GST</b> = price without GST &times; (1 + GST rate), or the same figure if you do not charge GST.</li>
+        <li><b>Each charge</b> = the amount you typed, or the percentage &times; the price you picked (without or with GST). <b>Charges</b> = commission + fixed fee + collection fee + shipping fee. If you do not claim GST credit, charges &times; (1 + GST rate on charges).</li>
+        <li><b>Profit per delivered order</b> = price without GST &minus; charges &minus; product cost &minus; packaging &minus; inbound.</li>
+        <li><b>Loss on each return</b> = (shipping per return + other charges not refunded, with GST on them if you do not claim credit) + product cost &times; (1 &minus; share resold) + packaging + inbound.</li>
+        <li><b>Profit per order sold</b> = (1 &minus; return rate) &times; profit per delivered order &minus; return rate &times; loss on each return.</li>
+        <li><b>Margin on price</b> = profit per order sold &divide; price without GST.</li>
+        <li><b>Break-even price</b> = the price where profit per order sold is zero. <b>Price for target margin</b> = the price where profit per order sold &divide; price without GST equals your target. Both are shown the way you entered your price, with your charges as typed.</li>
+        <li><b>Break-even ad spend</b> = profit per order sold, if it is above zero. <b>Profit after ads</b> = profit per order sold &minus; ad spend per order.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What this assumes</h2>
+      <ul>
+        <li>Charges apply only to orders that are delivered and kept. Anything the marketplace still charges on a return goes in shipping per return or other charges not refunded.</li>
+        <li>Returns and RTO are one rate. A returned order earns nothing, and its packaging and inbound cost are lost. Product cost is lost only for the share you cannot resell.</li>
+        <li>Charges that change by price or weight stay as typed. Re-enter them if you test a new price.</li>
+      </ul>
+      <h2>What it leaves out</h2>
+      <ul>
+        <li><b>Overheads and income tax:</b> this is profit per order, before salaries, rent and tax.</li>
+        <li><b>Payment timing, TCS and TDS:</b> they affect cash flow more than profit.</li>
+        <li><b>Repeat purchases:</b> if customers come back, an ad can be worth more than its first sale.</li>
+      </ul>
+      <p>The tool has no built-in marketplace rates, because they change. This is a planning estimate, not tax advice, so check GST treatment with your accountant.</p>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="faq-title">
+    <div class="faq">
+      <h2 id="faq-title">FAQ</h2>
+      <h3>Are the marketplace charges built in?</h3>
+      <p>No. You type every charge from your own settlement report, because rates and fee names change. These are planning figures, not live account rates or tax advice.</p>
+      <h3>What is the difference between the two profit numbers?</h3>
+      <p>Profit per delivered order is what one kept order leaves you. Profit per order sold averages in your returns and RTO, so it is the number to plan with.</p>
+      <h3>How do I treat RTO and customer returns?</h3>
+      <p>This version uses one return rate for both. Put the shipping you pay on a return and any charge you do not get back in the return boxes.</p>
+      <h3>I am not GST-registered. What do I change?</h3>
+      <p>Open GST settings and turn off &#39;I charge GST&#39;. Your selling price is then your sale value, and no GST is taken out of it.</p>
+      <h3>Is my data safe?</h3>
+      <p>The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Nothing you enter leaves your device.</p>
+    </div>
+    <div>
+      <h2>More from YAE Digital</h2>
+      <p>Selling on Amazon? Try the <a href="/tools/margin-reality-check/index.html">Margin Reality Check</a>, which works with Amazon's charges.</p>
+      <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/audit.html">Free audit</a></p>
+    </div>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the marketplace charges built in?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type every charge from your own settlement report, because rates and fee names change. These are planning figures, not live account rates or tax advice."}}, {"@type": "Question", "name": "What is the difference between the two profit numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Profit per delivered order is what one kept order leaves you. Profit per order sold averages in your returns and RTO, so it is the number to plan with."}}, {"@type": "Question", "name": "How do I treat RTO and customer returns?", "acceptedAnswer": {"@type": "Answer", "text": "This version uses one return rate for both. Put the shipping you pay on a return and any charge you do not get back in the return boxes."}}, {"@type": "Question", "name": "I am not GST-registered. What do I change?", "acceptedAnswer": {"@type": "Answer", "text": "Open GST settings and turn off 'I charge GST'. Your selling price is then your sale value, and no GST is taken out of it."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Nothing you enter leaves your device."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your numbers stay on your device.</b> They are worked out inside this page, and its security policy blocks it from sending data anywhere. There is no account and no analytics.</p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>. Selling on Amazon too? Try the <a href="/tools/margin-reality-check/index.html">Margin Reality Check</a>.</p>
+    <p class="fine">Independent tool, not affiliated with or endorsed by Flipkart, Meesho or Myntra. Their names belong to their owners.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20used%20the%20Marketplace%20Profit%20Calculator%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

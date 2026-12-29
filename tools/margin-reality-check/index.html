@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free Margin Reality Check for Amazon India | YAE Digital</title>
+<meta name="description" content="Free profit calculator for Amazon India sellers. See contribution margin, break-even ACOS, maximum CPC and minimum price, with GST handled properly. Runs in your browser.">
+<link rel="canonical" href="https://yaedigital.com/tools/margin-reality-check/index.html">
+<meta property="og:title" content="Free Margin Reality Check for Amazon India | YAE Digital">
+<meta property="og:description" content="Free profit calculator for Amazon India sellers. See contribution margin, break-even ACOS, maximum CPC and minimum price, with GST handled properly. Runs in your browser.">
+<meta property="og:url" content="https://yaedigital.com/tools/margin-reality-check/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css"><link rel="stylesheet" href="/css/fx.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">Margin Reality Check</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your numbers never leave your browser</span>
+  </div>
+
+  <section class="intro">
+    <h1>Know what each sale really leaves you, and how much you can spend on ads.</h1>
+    <p>Enter your price, Amazon fees, costs and returns. You get your contribution margin and the ACOS at which each sale stops making money, with GST handled the way your ad report counts it. Built for Amazon India sellers.</p>
+    <p class="fine">Planning figures, not live account rates or tax advice.</p>
+  </section>
+
+  <div class="work">
+    <form class="inputs" id="inputs" autocomplete="off" aria-label="Product details">
+      <div class="live-bar" aria-hidden="true"><span>Break-even ACOS <b id="live-acos"></b></span><span>Contribution <b id="live-contribution"></b></span></div>
+      <p class="example-note" id="example-note">Every field starts empty because the rates and costs must be your own. <button type="button" class="linkish" id="load-example">Try a fictional example</button></p>
+
+      <fieldset>
+        <legend>Your price</legend>
+        <div class="fields">
+          <label class="field" for="price"><span>Price the customer pays</span><span class="entry"><i>₹</i><input id="price" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="gstPercent"><span>GST on the product</span><span class="entry"><input id="gstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Amazon fees per unit, before GST</legend>
+        <p class="hint">Estimate them with Amazon's Revenue Calculator or on a settlement line.</p>
+        <div class="fields">
+          <div class="field">
+            <span id="referral-label">Referral fee</span>
+            <div class="segmented" role="group" aria-labelledby="referral-label">
+              <button type="button" id="mode-percent" class="segment" aria-pressed="true">%</button>
+              <button type="button" id="mode-amount" class="segment" aria-pressed="false">₹</button>
+            </div>
+          </div>
+          <label class="field" for="referralPercent" id="referral-percent-field"><span>Referral rate</span><span class="entry"><input id="referralPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="referralAmount" id="referral-amount-field" hidden><span>Referral per unit</span><span class="entry"><i>₹</i><input id="referralAmount" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+        <div class="fields three">
+          <label class="field" for="closingFee"><span>Closing</span><span class="entry"><i>₹</i><input id="closingFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="fulfilmentFee"><span>Fulfilment</span><span class="entry"><i>₹</i><input id="fulfilmentFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="storageFee"><span>Storage</span><span class="entry"><i>₹</i><input id="storageFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your costs per unit</legend>
+        <div class="fields">
+          <label class="field" for="productCost"><span>Product cost</span><span class="entry"><i>₹</i><input id="productCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="otherCost"><span>Inbound and packaging</span><span class="entry"><i>₹</i><input id="otherCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Returns</legend>
+        <div class="fields three">
+          <label class="field" for="returnPercent"><span>Return rate</span><span class="entry"><input id="returnPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="resalePercent"><span>Can be resold</span><span class="entry"><input id="resalePercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="returnCost"><span>Fees per return</span><span class="entry"><i>₹</i><input id="returnCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ads and goals</legend>
+        <div class="fields three">
+          <label class="field" for="conversionPercent"><span>Conversion rate</span><span class="entry"><input id="conversionPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="plannedAcosPercent"><span>Planned ACOS</span><span class="entry"><input id="plannedAcosPercent" type="number" min="0" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="targetMarginPercent"><span>Target margin</span><span class="entry"><input id="targetMarginPercent" type="number" min="0" max="99" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </fieldset>
+
+      <details class="settings" id="settings">
+        <summary>GST settings</summary>
+        <div class="settings-body">
+          <p class="hint"><b>How GST is counted:</b> sales are taken without GST, and GST is added on Amazon's fees. Ad reports may or may not count GST in sales, so run the check below and pick the setting that fits yours.</p>
+          <label class="check" for="adExclusive"><input id="adExclusive" type="checkbox"><span><b>My ad report's sales exclude GST.</b> To check, divide a SKU's ad sales by its ad units. If you get your price ÷ (1 + GST rate), leave this on.</span></label>
+          <label class="check" for="claimCredit"><input id="claimCredit" type="checkbox"><span><b>I claim GST credit on Amazon's fees.</b> Turn this off and fees rise by the rate below. Enter product cost as what it costs you after any credit.</span></label>
+          <label class="field" for="feeGstPercent"><span>GST on Amazon's fees</span><span class="entry"><input id="feeGstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <fieldset class="radio-set">
+            <legend>Referral fee is charged on</legend>
+            <label class="check" for="base-inclusive"><input id="base-inclusive" type="radio" name="referralBase" value="inclusive"><span>The price including GST</span></label>
+            <label class="check" for="base-exclusive"><input id="base-exclusive" type="radio" name="referralBase" value="exclusive"><span>The price excluding GST</span></label>
+            <p class="hint">Compare one real order's referral fee with your rate to see which fits your account.</p>
+          </fieldset>
+        </div>
+      </details>
+    </form>
+
+    <div class="results" aria-live="polite">
+      <section class="headline" aria-labelledby="headline-title">
+        <h2 id="headline-title" class="headline-title"></h2>
+        <div class="big-numbers">
+          <div>
+            <span class="label">Break-even ACOS</span>
+            <span class="big" id="break-even"></span>
+            <span class="note" id="break-even-note"></span>
+          </div>
+          <div>
+            <span class="label">Contribution per unit</span>
+            <span class="big" id="contribution"></span>
+            <span class="note" id="margin-note"></span>
+          </div>
+        </div>
+        <a class="button primary jump" href="#inputs">Enter your numbers</a>
+      </section>
+
+      <dl class="stats">
+        <div><dt>Break-even ROAS</dt><dd id="roas"></dd></div>
+        <div><dt>Maximum CPC</dt><dd id="max-cpc"></dd><dd class="note" id="max-cpc-note"></dd></div>
+        <div><dt>Minimum price</dt><dd id="min-price"></dd><dd class="note">For zero contribution</dd></div>
+        <div><dt>Price for target margin</dt><dd id="target-price"></dd><dd class="note" id="target-price-note"></dd></div>
+        <div><dt>Ad spend per order</dt><dd id="ad-spend"></dd><dd class="note" id="ad-spend-note"></dd></div>
+        <div><dt>Profit after ads</dt><dd id="profit-after"></dd><dd class="note">Per unit, at that ad spend</dd></div>
+      </dl>
+
+      <section class="gst" aria-labelledby="gst-title">
+        <h2 id="gst-title">Compare ACOS with the right sales figure</h2>
+        <p id="gst-sentence"></p>
+        <div class="gst-compare">
+          <div id="gst-net"><span class="label">On the price excluding GST</span><b id="gst-net-value"></b></div>
+          <div id="gst-inclusive"><span class="label">On the price including GST</span><b id="gst-inclusive-value"></b></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="flow-title">
+        <h2 id="flow-title">Where each sale goes</h2>
+        <p class="note">Average per unit shipped, including units that come back.</p>
+        <div class="chart" id="chart"><div class="tooltip" id="tooltip" hidden></div></div>
+      </section>
+    </div>
+  </div>
+
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want us to fix this?</h2>
+    <p>YAE Digital will go through your Amazon account with you and show where margin is leaking. The audit is free.</p>
+    <a class="button" href="https://wa.me/919185028110?text=Hi%2C%20I%20used%20the%20Margin%20Reality%20Check%20on%20yaedigital.com%20and%20want%20a%20free%20audit" target="_blank" rel="noopener">Get a free audit on WhatsApp</a>
+  </section>
+
+  <section aria-labelledby="catalogue-title" id="catalogue">
+    <div class="section-head">
+      <h2 id="catalogue-title">Check your whole catalogue</h2>
+      <button class="button" id="download" type="button">Download results</button>
+    </div>
+    <p class="section-note">Fill in the template and add it here. It uses the GST settings above.</p>
+    <div class="catalogue-actions">
+      <label class="button primary" for="file-input">Add your CSV</label>
+      <input id="file-input" class="visually-hidden" type="file" accept=".csv,.tsv,.txt">
+      <a class="button" href="demo/products-template.csv" download>Download template</a>
+      <button class="button quiet" id="load-catalogue-example" type="button">Try a fictional example catalogue</button>
+      <button class="button quiet" id="reset" type="button" hidden>Clear</button>
+    </div>
+    <p class="file-message" id="file-message" role="alert" hidden></p>
+    <p class="source-line"><span class="chip" id="catalogue-chip" hidden>Example</span> <span id="catalogue-source"></span></p>
+    <dl class="stats catalogue-stats">
+      <div><dt>Products losing money before ads</dt><dd id="losing"></dd><dd class="note" id="losing-note"></dd></div>
+      <div><dt>Contribution per month</dt><dd id="catalogue-contribution"></dd><dd class="note" id="catalogue-contribution-note"></dd></div>
+      <div><dt>Break-even TACoS</dt><dd id="tacos"></dd><dd class="note">The most you can spend on ads across all these sales, as a share of ad-basis sales.</dd></div>
+    </dl>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr id="table-head"></tr></thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="method-title">
+    <div>
+      <h2 id="method-title">How we worked this out</h2>
+      <ul>
+        <li><b>Contribution per unit</b> = price without GST, kept after returns, minus referral, closing, fulfilment and storage fees, product cost, return losses and inbound costs.</li>
+        <li><b>Break-even ACOS</b> = contribution per unit &divide; the sales figure your ad report counts (price without or with GST, as you set).</li>
+        <li><b>Break-even ROAS</b> = 1 &divide; break-even ACOS.</li>
+        <li><b>Maximum CPC</b> = contribution per unit &times; conversion rate.</li>
+      </ul>
+      <h2>What this assumes</h2>
+      <ul>
+        <li>Refunded sales bring no revenue, and we assume the referral fee comes back. Closing, fulfilment and storage fees stay charged. Use fees per return for anything Amazon keeps, including any part of the referral fee.</li>
+        <li>A returned unit you can resell costs you nothing extra in stock. The rest of its product cost is lost.</li>
+        <li>Break-even ACOS doesn't shrink for returns in its denominator, because ad reports count an order when it's placed.</li>
+        <li>The minimum price assumes your fees stay the same. Closing fees change by price band, so re-enter them at the new price.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What it leaves out</h2>
+      <ul>
+        <li><b>TCS and TDS:</b> ask your accountant how you claim these back. They are not counted here.</li>
+        <li><b>Overheads and income tax:</b> this is contribution margin, before salaries, rent and tax.</li>
+        <li><b>Repeat purchases:</b> if customers come back, an ad can be worth more than its first sale. Decide that with your own data.</li>
+      </ul>
+      <p>The tool has no built-in Amazon rates, because they change. This is a planning estimate, not tax advice, so check GST treatment with your accountant.</p>
+      <p><b>How GST is counted:</b> sales are worked out on the price without GST, and Amazon's fees get GST on top. Pick <b>My ad report's sales exclude GST</b> if your ad sales per unit equal price &divide; (1 + GST rate). Tick <b>I claim GST credit</b> only if you can set off the GST on Amazon's fees.</p>
+    </div>
+  </section>
+  <section class="notes" aria-labelledby="faq-title">
+    <div class="faq">
+      <h2 id="faq-title">FAQ</h2>
+      <h3>What is break-even ACOS?</h3>
+      <p>The share of your ad-basis sales you can spend on ads before a sale stops making money. It equals contribution per unit divided by the sales figure your ad report counts.</p>
+      <h3>Which GST setting should I pick?</h3>
+      <p>Divide a SKU&#39;s ad sales by its ad units. If you get your price divided by (1 + GST rate), your report excludes GST, so leave &#39;My ad report&#39;s sales exclude GST&#39; on. If you get the full price, turn it off.</p>
+      <h3>Are Amazon&#39;s rates built in?</h3>
+      <p>No. You type your own referral, closing, fulfilment and storage fees, because they change. These are planning figures, not live account rates or tax advice.</p>
+      <h3>Is my data safe?</h3>
+      <p>The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Nothing you enter or upload leaves your device.</p>
+      <h3>How do I check my whole catalogue?</h3>
+      <p>Download the CSV template, fill in one row per SKU, then add the file in the catalogue section. You get contribution, margin, break-even ACOS and minimum price for every product.</p>
+    </div>
+    <div>
+      <h2>More from YAE Digital</h2>
+      <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/tools/acos-reality-check/index.html">ACOS Reality Check</a> <a class="button" href="/audit.html">Free audit</a></p>
+    </div>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is break-even ACOS?", "acceptedAnswer": {"@type": "Answer", "text": "The share of your ad-basis sales you can spend on ads before a sale stops making money. It equals contribution per unit divided by the sales figure your ad report counts."}}, {"@type": "Question", "name": "Which GST setting should I pick?", "acceptedAnswer": {"@type": "Answer", "text": "Divide a SKU's ad sales by its ad units. If you get your price divided by (1 + GST rate), your report excludes GST, so leave 'My ad report's sales exclude GST' on. If you get the full price, turn it off."}}, {"@type": "Question", "name": "Are Amazon's rates built in?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type your own referral, closing, fulfilment and storage fees, because they change. These are planning figures, not live account rates or tax advice."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Nothing you enter or upload leaves your device."}}, {"@type": "Question", "name": "How do I check my whole catalogue?", "acceptedAnswer": {"@type": "Answer", "text": "Download the CSV template, fill in one row per SKU, then add the file in the catalogue section. You get contribution, margin, break-even ACOS and minimum price for every product."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your numbers stay on your device.</b> They are worked out inside this page, and its security policy blocks it from sending data anywhere. There is no account and no analytics.</p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>. Also try <a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a>, which shows how much of your ACOS is halo.</p>
+    <p class="fine">Independent tool, not affiliated with or endorsed by Amazon. Amazon is a trademark of Amazon.com, Inc. or its affiliates.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20used%20the%20Margin%20Reality%20Check%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<script src="vendor/papaparse.min.js"></script>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

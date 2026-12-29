@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free Ad Budget Planner for Amazon India | YAE Digital</title>
+<meta name="description" content="Free ad budget planner for Amazon India sellers. Enter your sales goal, CPC and conversion rate to see the clicks and ad spend you need, and whether your ACOS is safe, tight or losing. Runs in your browser.">
+<link rel="canonical" href="https://yaedigital.com/tools/ad-budget-planner/index.html">
+<meta property="og:title" content="Free Ad Budget Planner for Amazon India | YAE Digital">
+<meta property="og:description" content="Free ad budget planner for Amazon India sellers. Enter your sales goal, CPC and conversion rate to see the clicks and ad spend you need, and whether your ACOS is safe, tight or losing. Runs in your browser.">
+<meta property="og:url" content="https://yaedigital.com/tools/ad-budget-planner/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css"><link rel="stylesheet" href="/css/fx.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/planner.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">Ad Budget Planner</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your numbers never leave your browser</span>
+  </div>
+
+  <section class="intro">
+    <h1>How many clicks and how much ad spend do you need to hit your sales goal?</h1>
+    <p>Type your monthly goal, your CPC and your conversion rate. You get the orders, clicks and ad spend it takes, and whether your ACOS is safe, tight or losing money. Built for Amazon India sellers.</p>
+    <p class="fine">Planning figures, not live account rates or tax advice.</p>
+  </section>
+
+  <div class="work">
+    <form class="inputs" id="inputs" autocomplete="off" aria-label="Your ad plan">
+      <div class="live-bar" aria-hidden="true"><span>Ad spend <b id="live-spend"></b></span><span>Clicks <b id="live-clicks"></b></span></div>
+      <p class="example-note" id="example-note">Every field starts empty because the CPC and conversion rate must be your own. <button type="button" class="linkish" id="load-example">Try a fictional example</button></p>
+
+      <fieldset>
+        <legend>Your goal</legend>
+        <div class="fields">
+          <div class="field">
+            <span id="goal-mode-label">Goal in</span>
+            <div class="segmented" role="group" aria-labelledby="goal-mode-label">
+              <button type="button" id="mode-rupees" class="segment" aria-pressed="true">₹ sales</button>
+              <button type="button" id="mode-units" class="segment" aria-pressed="false">Units</button>
+            </div>
+          </div>
+          <label class="field" for="goal"><span id="goal-label">Monthly sales goal</span><span class="entry"><i id="goal-unit">₹</i><input id="goal" type="number" min="0" step="any" inputmode="decimal"></span></label>
+        </div>
+        <div class="fields">
+          <label class="field" for="adSharePercent"><span>Share of sales from ads</span><span class="entry"><input id="adSharePercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+        <p class="hint" id="goal-hint">Your goal is counted the way your ad report counts sales.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your product</legend>
+        <div class="fields">
+          <label class="field" for="price"><span id="price-label">Price the customer pays</span><span class="entry"><i>₹</i><input id="price" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="gstPercent"><span>GST on the product</span><span class="entry"><input id="gstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your ads</legend>
+        <div class="fields three">
+          <label class="field" for="cpc"><span>Expected CPC</span><span class="entry"><i>₹</i><input id="cpc" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          <label class="field" for="conversionPercent"><span>Conversion rate</span><span class="entry"><input id="conversionPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <label class="field" for="plannedAcosPercent"><span>Planned ACOS</span><span class="entry"><input id="plannedAcosPercent" type="number" min="0" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+        <p class="hint">Use figures from your own ad reports. This tool has no built-in CPC or conversion rate.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Break-even ACOS</legend>
+        <div class="segmented" role="group" aria-label="How to get break-even ACOS">
+          <button type="button" id="be-costs" class="segment wide" aria-pressed="true">Work it out from my costs</button>
+          <button type="button" id="be-typed" class="segment wide" aria-pressed="false">I know it</button>
+        </div>
+        <div class="fields" id="typed-fields" hidden>
+          <label class="field" for="typedAcosPercent"><span>Break-even ACOS (on your ad report's sales)</span><span class="entry"><input id="typedAcosPercent" type="number" min="0" step="any" inputmode="decimal"><i>%</i></span></label>
+        </div>
+        <div id="cost-fields" class="cost-fields">
+          <p class="hint">Amazon fees per unit, before GST. Estimate them with Amazon's Revenue Calculator or on a settlement line.</p>
+          <div class="fields three">
+            <label class="field" for="referralPercent"><span>Referral rate</span><span class="entry"><input id="referralPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+            <label class="field" for="closingFee"><span>Closing</span><span class="entry"><i>₹</i><input id="closingFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+            <label class="field" for="fulfilmentFee"><span>Fulfilment</span><span class="entry"><i>₹</i><input id="fulfilmentFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          </div>
+          <div class="fields three">
+            <label class="field" for="storageFee"><span>Storage</span><span class="entry"><i>₹</i><input id="storageFee" type="number" min="0" step="any" inputmode="decimal"></span></label>
+            <label class="field" for="productCost"><span>Product cost</span><span class="entry"><i>₹</i><input id="productCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+            <label class="field" for="otherCost"><span>Inbound, packaging</span><span class="entry"><i>₹</i><input id="otherCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          </div>
+          <div class="fields three">
+            <label class="field" for="returnPercent"><span>Return rate</span><span class="entry"><input id="returnPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+            <label class="field" for="resalePercent"><span>Can be resold</span><span class="entry"><input id="resalePercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+            <label class="field" for="returnCost"><span>Fees per return</span><span class="entry"><i>₹</i><input id="returnCost" type="number" min="0" step="any" inputmode="decimal"></span></label>
+          </div>
+        </div>
+      </fieldset>
+
+      <details class="settings" id="settings" open>
+        <summary>GST settings</summary>
+        <div class="settings-body">
+          <p class="hint"><b>How GST is counted:</b> contribution per unit is always worked out on the price without GST. Break-even ACOS is then compared with the sales figure your ad report counts, with or without GST. Your sales goal and the "price on your report" use that same figure.</p>
+          <label class="check" for="gstApplies"><input id="gstApplies" type="checkbox"><span><b>The price I typed includes GST.</b> Turn this off if GST does not apply, or if you typed a price that already excludes GST. GST then counts as 0%.</span></label>
+          <label class="check" for="adExclusive"><input id="adExclusive" type="checkbox"><span><b>My ad report's sales exclude GST.</b> This is on to start with. Turn it off if your report counts the full price the customer pays. To check, divide a SKU's ad sales by its ad units and compare with your price.</span></label>
+          <label class="check" for="claimCredit"><input id="claimCredit" type="checkbox"><span><b>I claim GST credit on Amazon's fees.</b> Turn this off and the fees rise by the rate below. Used only when you work out break-even from costs. Enter product cost as what it costs you after any credit. Ask your accountant if you can claim it.</span></label>
+          <label class="field" for="feeGstPercent"><span>GST on Amazon's fees</span><span class="entry"><input id="feeGstPercent" type="number" min="0" max="100" step="any" inputmode="decimal"><i>%</i></span></label>
+          <fieldset class="radio-set">
+            <legend>Referral fee is charged on</legend>
+            <label class="check" for="base-inclusive"><input id="base-inclusive" type="radio" name="referralBase" value="inclusive"><span>The price including GST</span></label>
+            <label class="check" for="base-exclusive"><input id="base-exclusive" type="radio" name="referralBase" value="exclusive"><span>The price excluding GST</span></label>
+            <p class="hint">Compare one real order's referral fee with your rate to see which fits your account.</p>
+          </fieldset>
+        </div>
+      </details>
+    </form>
+
+    <div class="results" aria-live="polite">
+      <section class="headline" aria-labelledby="headline-title">
+        <h2 id="headline-title" class="headline-title"></h2>
+        <ul class="problems" id="problems" hidden></ul>
+        <div class="big-numbers">
+          <div>
+            <span class="label">Clicks needed</span>
+            <span class="big" id="clicks"></span>
+            <span class="note" id="clicks-note"></span>
+          </div>
+          <div>
+            <span class="label">Ad spend</span>
+            <span class="big" id="spend"></span>
+            <span class="note" id="spend-note"></span>
+          </div>
+        </div>
+        <div class="verdicts">
+          <div class="verdict" id="verdict-planned" hidden><span class="label">Your planned ACOS</span><b class="status" id="planned-status"></b><span class="note" id="planned-note"></span></div>
+          <div class="verdict" id="verdict-implied" hidden><span class="label">ACOS your CPC implies</span><b class="status" id="implied-status"></b><span class="note" id="implied-note"></span></div>
+        </div>
+        <ul class="warnings" id="warnings" hidden></ul>
+        <a class="button primary jump" href="#inputs">Enter your numbers</a>
+      </section>
+
+      <dl class="stats">
+        <div><dt>Orders from ads</dt><dd id="orders"></dd><dd class="note" id="orders-note"></dd></div>
+        <div><dt>Ad sales</dt><dd id="ad-sales"></dd><dd class="note" id="ad-sales-note"></dd></div>
+        <div><dt>Break-even ACOS</dt><dd id="break-even"></dd><dd class="note" id="break-even-note"></dd></div>
+        <div><dt>Break-even ROAS</dt><dd id="roas"></dd><dd class="note">1 &divide; break-even ACOS</dd></div>
+        <div><dt>Maximum CPC</dt><dd id="max-cpc"></dd><dd class="note" id="max-cpc-note"></dd></div>
+        <div><dt>Spend at planned ACOS</dt><dd id="spend-acos"></dd><dd class="note" id="spend-acos-note"></dd></div>
+        <div><dt>Profit after ads</dt><dd id="profit"></dd><dd class="note">At the spend from your CPC. Ad orders only</dd></div>
+        <div><dt>Profit at planned ACOS</dt><dd id="profit-planned"></dd><dd class="note">Ad orders only</dd></div>
+        <div><dt>Price on your report</dt><dd id="report-price"></dd><dd class="note" id="report-price-note"></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want us to plan this with you?</h2>
+    <p>YAE Digital will go through your Amazon ad account with you and show where spend is leaking. The audit is free, and we reply within one working day.</p>
+    <a class="button" href="https://wa.me/919185028110?text=Hi%2C%20I%20used%20the%20Ad%20Budget%20Planner%20on%20yaedigital.com%20and%20want%20a%20free%20audit" target="_blank" rel="noopener">Get a free ad audit on WhatsApp</a>
+  </section>
+
+  <section class="plan-check" aria-labelledby="pair-title">
+    <h2 id="pair-title">Plan it, then check it</h2>
+    <p class="section-note">A plan is only as good as the break-even behind it, and the real ACOS that follows.</p>
+    <p class="catalogue-actions"><a class="button" href="/tools/margin-reality-check/index.html">1. Check your margin first: Margin Reality Check</a> <a class="button" href="/tools/acos-reality-check/index.html">2. Then check your real ACOS: ACOS Reality Check</a></p>
+  </section>
+
+  <section class="notes" aria-labelledby="method-title">
+    <div>
+      <h2 id="method-title">How we worked this out</h2>
+      <ul>
+        <li><b>Price on your report</b> = what the customer pays, or that price &divide; (1 + GST rate) if your ad report excludes GST. Your goal is on this same basis.</li>
+        <li><b>Contribution per unit</b> = price without GST, kept after returns, minus referral, closing, fulfilment and storage fees, product cost, return losses and inbound costs. With "I claim GST credit" off, the fees are multiplied by (1 + GST rate on fees). It always uses the price without GST.</li>
+        <li><b>Break-even ACOS</b> = contribution per unit &divide; price on your report. If you type your own, we use it as given.</li>
+        <li><b>Break-even ROAS</b> = 1 &divide; break-even ACOS.</li>
+        <li><b>Maximum CPC</b> = break-even ACOS &times; price on your report &times; conversion rate.</li>
+        <li><b>Ad sales</b> = sales goal &times; share of sales from ads. A goal in units becomes rupees first: units &times; price on your report.</li>
+        <li><b>Orders from ads</b> = ad sales &divide; price on your report.</li>
+        <li><b>Clicks needed</b> = orders from ads &divide; conversion rate.</li>
+        <li><b>Ad spend</b> = clicks needed &times; CPC.</li>
+        <li><b>Spend at planned ACOS</b> = ad sales &times; planned ACOS.</li>
+        <li><b>ACOS your CPC implies</b> = CPC &divide; (price on your report &times; conversion rate). It equals ad spend &divide; ad sales. If it differs from your planned ACOS, the two spend figures differ, and we say so.</li>
+        <li><b>Profit after ads</b> = orders from ads &times; contribution per unit &minus; ad spend. It counts ad orders only, not organic orders.</li>
+        <li><b>Safe, tight, losing:</b> losing means the ACOS is above break-even. Tight means it is within 20% of break-even (80% of it or more). Safe is below that. The 20% is our own rule of thumb, not an Amazon figure.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What this assumes</h2>
+      <ul>
+        <li>One product, one month, one average CPC and conversion rate. For several products, enter a blended average and treat the result as a rough guide.</li>
+        <li>Every ad order earns the same contribution. Repeat buyers, halo sales and organic lift are left out.</li>
+        <li>Your ads are billed per click, as Sponsored Products are. Ads billed any other way do not fit this plan.</li>
+        <li>Because every figure scales in a straight line with your goal, there is no "lowest goal that breaks even" without a fixed monthly cost. We do not guess one.</li>
+      </ul>
+      <h2>What it leaves out</h2>
+      <ul>
+        <li><b>Organic orders:</b> the goal splits into ad and non-ad sales, and only the ad part is worked out here.</li>
+        <li><b>Overheads, TCS, TDS and income tax:</b> this is contribution, before salaries, rent and tax.</li>
+      </ul>
+      <p>The tool has no built-in Amazon rates, because they change. These are planning figures, not live account rates or tax advice. Check GST treatment with your accountant.</p>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="faq-title">
+    <div class="faq">
+      <h2 id="faq-title">FAQ</h2>
+      <h3>How does the planner work out the clicks and the ad spend?</h3>
+      <p>It takes your monthly goal and the share that comes from ads, which gives ad sales. Ad sales divided by your price gives orders. Orders divided by your conversion rate gives clicks, and clicks times your CPC gives ad spend. Every step is listed under How we worked this out.</p>
+      <h3>Why do my CPC and my planned ACOS give different spend figures?</h3>
+      <p>Your CPC and conversion rate imply an ACOS of CPC divided by (price x conversion rate). If that is not your planned ACOS, the spend from clicks and the spend from ACOS differ. The tool shows both and tells you which ACOS your CPC really gives. Change one of the three until they agree.</p>
+      <h3>What do safe, tight and losing mean?</h3>
+      <p>Losing means your ACOS is above break-even, so each ad order costs more than it earns before ads. Tight means it is within 20% of break-even, so a small rise in CPC or fall in conversion tips it over. Safe means it is comfortably below. The 20% is our own rule of thumb.</p>
+      <h3>Which GST setting should I pick?</h3>
+      <p>Divide a SKU's ad sales by its ad units. If you get the full price the customer pays, your report includes GST, so turn 'My ad report's sales exclude GST' off. If you get the price divided by (1 + GST rate), leave it on, as it is to start with. The setting changes which sales figure break-even ACOS and your goal are measured against.</p>
+      <h3>Does profit after ads include my organic orders?</h3>
+      <p>No. It covers ad-driven orders only: orders from ads times contribution per unit, minus ad spend. Organic orders, repeat buyers and halo sales are not counted.</p>
+      <h3>Are CPC, conversion rate or Amazon's rates built in? Is my data safe?</h3>
+      <p>No rates are built in. You type your own CPC, conversion rate and fees, because they change. The tool runs in your browser and its security policy blocks sending data anywhere. Nothing is saved.</p>
+    </div>
+    <div>
+      <h2>More from YAE Digital</h2>
+      <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/tools/margin-reality-check/index.html">Margin Reality Check</a> <a class="button" href="/tools/acos-reality-check/index.html">ACOS Reality Check</a> <a class="button" href="/audit.html">Free audit</a></p>
+    </div>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the planner work out the clicks and the ad spend?", "acceptedAnswer": {"@type": "Answer", "text": "It takes your monthly goal and the share that comes from ads, which gives ad sales. Ad sales divided by your price gives orders. Orders divided by your conversion rate gives clicks, and clicks times your CPC gives ad spend. Every step is listed under How we worked this out."}}, {"@type": "Question", "name": "Why do my CPC and my planned ACOS give different spend figures?", "acceptedAnswer": {"@type": "Answer", "text": "Your CPC and conversion rate imply an ACOS of CPC divided by (price x conversion rate). If that is not your planned ACOS, the spend from clicks and the spend from ACOS differ. The tool shows both and tells you which ACOS your CPC really gives. Change one of the three until they agree."}}, {"@type": "Question", "name": "What do safe, tight and losing mean?", "acceptedAnswer": {"@type": "Answer", "text": "Losing means your ACOS is above break-even, so each ad order costs more than it earns before ads. Tight means it is within 20% of break-even, so a small rise in CPC or fall in conversion tips it over. Safe means it is comfortably below. The 20% is our own rule of thumb."}}, {"@type": "Question", "name": "Which GST setting should I pick?", "acceptedAnswer": {"@type": "Answer", "text": "Divide a SKU's ad sales by its ad units. If you get the full price the customer pays, your report includes GST, so turn 'My ad report's sales exclude GST' off. If you get the price divided by (1 + GST rate), leave it on, as it is to start with. The setting changes which sales figure break-even ACOS and your goal are measured against."}}, {"@type": "Question", "name": "Does profit after ads include my organic orders?", "acceptedAnswer": {"@type": "Answer", "text": "No. It covers ad-driven orders only: orders from ads times contribution per unit, minus ad spend. Organic orders, repeat buyers and halo sales are not counted."}}, {"@type": "Question", "name": "Are CPC, conversion rate or Amazon's rates built in? Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "No rates are built in. You type your own CPC, conversion rate and fees, because they change. The tool runs in your browser and its security policy blocks sending data anywhere. Nothing is saved."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your numbers stay on your device.</b> They are worked out inside this page, and its security policy blocks it from sending data anywhere. There is no account, nothing is saved and there is no analytics.</p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>. Plan it here, then check it with <a href="/tools/margin-reality-check/index.html">Margin Reality Check</a> and <a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a>.</p>
+    <p class="fine">Planning figures, not live account rates or tax advice. Independent tool, not affiliated with or endorsed by Amazon. Amazon is a trademark of Amazon.com, Inc. or its affiliates.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20used%20the%20Ad%20Budget%20Planner%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

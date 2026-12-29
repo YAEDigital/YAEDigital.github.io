@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free ACOS Reality Check for Amazon India | YAE Digital</title>
+<meta name="description" content="Upload your Amazon ad report. See reported ACOS, direct ACOS without halo sales, and which SKUs pay for their ads. Free, runs in your browser.">
+<link rel="canonical" href="https://yaedigital.com/tools/acos-reality-check/index.html">
+<meta property="og:title" content="Free ACOS Reality Check for Amazon India | YAE Digital">
+<meta property="og:description" content="Upload your Amazon ad report. See reported ACOS, direct ACOS without halo sales, and which SKUs pay for their ads. Free, runs in your browser.">
+<meta property="og:url" content="https://yaedigital.com/tools/acos-reality-check/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">ACOS Reality Check</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your report never leaves your browser</span>
+  </div>
+
+  <section class="intro">
+    <div class="intro-copy">
+      <h1>See what your Amazon ads earn without the halo.</h1>
+      <p>Amazon's ACOS counts sales of other products bought after the click. Add your Sponsored Products report to see which SKUs pay for their own ads and which only look like they do.</p>
+    </div>
+    <div class="drop" id="drop">
+      <p class="drop-title">Drop your Advertised Product report here</p>
+      <p class="drop-hint">.csv or .xlsx. Add a Search Term report to check wasted spend too.</p>
+      <label class="button primary" for="file-input">Choose files</label>
+      <input id="file-input" class="visually-hidden" type="file" multiple accept=".csv,.tsv,.txt,.xlsx,.xlsm,.xls">
+      <a class="drop-link" href="#how-to">Where do I get this report?</a>
+      <p class="drop-error" id="drop-error" role="alert" hidden></p>
+    </div>
+  </section>
+
+  <div class="source" id="source" aria-live="polite">
+    <span class="source-chip" id="source-chip">Demo</span>
+    <span class="source-text" id="source-text"></span>
+    <button class="button quiet" id="reset" type="button" hidden>Back to demo</button>
+  </div>
+
+  <section class="verdict" aria-labelledby="verdict-title">
+    <h2 id="verdict-title" class="verdict-title"></h2>
+    <div class="numbers">
+      <div class="number">
+        <span class="number-label">Reported ACOS</span>
+        <span class="number-value reported" id="reported"></span>
+        <span class="number-note">Spend ÷ all attributed sales. This is the figure the console shows.</span>
+      </div>
+      <div class="number">
+        <span class="number-label">Direct ACOS</span>
+        <span class="number-value direct" id="direct"></span>
+        <span class="number-note">Spend ÷ sales of the product you advertised.</span>
+      </div>
+    </div>
+    <div class="split" id="split" role="img"></div>
+    <div class="split-legend" id="split-legend"></div>
+    <p class="fine" id="totals-line"></p>
+  </section>
+
+  <section aria-labelledby="target-title">
+    <h2 id="target-title">Set your target</h2>
+    <div class="target">
+      <div class="target-controls">
+        <label for="target-range">Target ACOS <output id="target-output" for="target-range"></output></label>
+        <input id="target-range" type="range" min="5" max="100" step="1" value="30">
+        <label class="margin" for="margin-input">Or enter contribution margin before ads
+          <span class="margin-field"><input id="margin-input" type="number" min="1" max="100" step="1" inputmode="numeric" placeholder="e.g. 35"><span>%</span></span>
+        </label>
+        <p class="fine">Your break-even ACOS equals that margin. Above it, each ad sale loses money.</p>
+      </div>
+      <div class="flip">
+        <p class="flip-sentence" id="flip-sentence"></p>
+        <dl class="flip-stats">
+          <div><dt>Pass on reported</dt><dd id="pass-reported"></dd></div>
+          <div><dt>Pass on direct</dt><dd id="pass-direct"></dd></div>
+          <div><dt>Spend that flips</dt><dd id="flip-spend"></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="map-title">
+    <h2 id="map-title">Every SKU, on both measures</h2>
+    <p class="section-note">Each dot is a SKU, sized by spend. Dots can't sit below the diagonal, because a product's own sales never exceed total sales.</p>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="chart">
+      <div class="tooltip" id="tooltip" hidden></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="table-title">
+    <div class="section-head">
+      <h2 id="table-title">What to do with each SKU</h2>
+      <button class="button" id="download" type="button">Download CSV</button>
+    </div>
+    <p class="section-note" id="group-note"></p>
+    <div class="filters" id="filters" role="group" aria-label="Filter by group"></div>
+    <label class="search" for="sku-search">Find a SKU or ASIN<input id="sku-search" type="search" autocomplete="off"></label>
+    <div class="table-wrap">
+      <table class="data" id="sku-table">
+        <thead><tr id="sku-head"></tr></thead>
+        <tbody id="sku-body"></tbody>
+      </table>
+    </div>
+    <p class="fine" id="table-note"></p>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want us to fix this?</h2>
+    <p>YAE Digital will go through your ad account with you and show where the money is leaking. The first audit is free.</p>
+    <a class="button" href="https://wa.me/919185028110?text=Hi%2C%20I%20used%20the%20ACOS%20Reality%20Check%20on%20yaedigital.com%20and%20want%20a%20free%20ad%20audit" target="_blank" rel="noopener">Get a free ad audit on WhatsApp</a>
+  </section>
+
+  <section aria-labelledby="terms-title">
+    <h2 id="terms-title">Search terms with no orders</h2>
+    <div id="terms-empty" class="empty" hidden>
+      <p>Add a Sponsored Products Search Term report to see which terms spent money without an order.</p>
+      <label class="button" for="file-input">Add report</label>
+    </div>
+    <div id="terms-body">
+      <p class="section-note" id="terms-note"></p>
+      <dl class="term-stats">
+        <div><dt>Zero-order spend</dt><dd id="term-zero"></dd><dd class="fine" id="term-zero-note"></dd></div>
+        <div><dt>Terms to cover half of it</dt><dd id="term-half"></dd><dd class="fine" id="term-half-note"></dd></div>
+        <div><dt>Enough clicks to act on</dt><dd id="term-proven"></dd><dd class="fine" id="term-proven-note"></dd></div>
+      </dl>
+      <h3>Spend by targeting type</h3>
+      <div class="kinds" id="term-kinds"></div>
+      <h3 id="proven-title">Terms to review first</h3>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th scope="col">Search term</th><th class="num" scope="col">Spend</th><th class="num" scope="col">Clicks</th></tr></thead>
+          <tbody id="term-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="checks-title">
+    <h2 id="checks-title">Checks on this data</h2>
+    <ul class="checks" id="checks"></ul>
+  </section>
+
+  <section class="notes" aria-labelledby="method-title">
+    <div>
+      <h2 id="method-title">How to read this</h2>
+      <p>Neither number is the whole truth. Halo sales are real money, so a SKU with poor direct ACOS may still be worth keeping. Direct ACOS tells you whether you can scale that product on its own.</p>
+      <p>The tool doesn't see margin by SKU, returns, repeat purchases or organic rank lift. Use it to decide where to look, then check before you change a bid.</p>
+      <p>A SKU counts as judged once it has 3 orders, or clicks of at least 3 ÷ your account's conversion rate. By then, zero orders is unlikely to be chance (under about 5%).</p>
+    </div>
+    <div id="how-to">
+      <h2>Getting your report</h2>
+      <ol>
+        <li>In the advertising console, go to <b>Measurement &amp; Reporting</b>, then <b>Sponsored Ads reports</b>, then <b>Create report</b>.</li>
+        <li>Choose <b>Sponsored Products</b> and report type <b>Advertised product</b>. Pick the last 30 days, then download it.</li>
+        <li>Optional: repeat with report type <b>Search term</b>.</li>
+        <li>Drop both files on this page.</li>
+      </ol>
+      <p>No report to hand? Try the sample files: <a href="demo/demo-advertised-product.csv">advertised product</a> and <a href="demo/demo-search-term.csv">search term</a>.</p>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="get-title">
+    <div>
+      <h2 id="get-title">What you get</h2>
+      <ul>
+        <li>Reported ACOS against direct ACOS.</li>
+        <li>Which SKUs pay for their own ads.</li>
+        <li>An action for every SKU.</li>
+        <li>Search terms that spent money and got no orders (add the optional Search term report).</li>
+      </ul>
+    </div>
+    <div>
+      <h2 id="faq-title">FAQ</h2>
+      <h3>What do halo and direct ACOS mean?</h3>
+      <p>Reported ACOS counts every sale an ad brings in, including sales of other products the shopper bought after clicking. Those extra sales are the halo. Direct ACOS leaves them out and counts only the advertised product, so you see what each ad earns on its own.</p>
+      <h3>Which report do I download?</h3>
+      <p>The Amazon Sponsored Products Advertised product report, as CSV or XLSX. For the search-term view, add the Search term report. It is optional.</p>
+      <h3>Is my data safe?</h3>
+      <p>The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Your report stays on your device.</p>
+      <h3>What do I do next?</h3>
+      <p>Start with the SKUs the tool says do not pay for their own ads, and with the search terms that spent money and got no orders. Or let us do it.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="more-title">
+    <h2 id="more-title">More from YAE Digital</h2>
+    <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/audit.html">Free audit</a></p>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do halo and direct ACOS mean?", "acceptedAnswer": {"@type": "Answer", "text": "Reported ACOS counts every sale an ad brings in, including sales of other products the shopper bought after clicking. Those extra sales are the halo. Direct ACOS leaves them out and counts only the advertised product, so you see what each ad earns on its own."}}, {"@type": "Question", "name": "Which report do I download?", "acceptedAnswer": {"@type": "Answer", "text": "The Amazon Sponsored Products Advertised product report, as CSV or XLSX. For the search-term view, add the Search term report. It is optional."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "The tool runs entirely in your browser, and its security policy blocks sending data anywhere. Your report stays on your device."}}, {"@type": "Question", "name": "What do I do next?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the SKUs the tool says do not pay for their own ads, and with the search terms that spent money and got no orders. Or let us do it."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your files stay on your device.</b> They are read inside this page, and its security policy blocks it from sending data anywhere. There is no account and no analytics. <a id="source-link" hidden>Read the source code.</a></p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>. Faihan is an ecommerce manager with nearly seven years on Amazon and other marketplaces. Found a report it can't read? <a href="https://www.linkedin.com/in/faihanshaikh16" rel="noopener">Message me on LinkedIn.</a></p>
+    <p class="fine">Independent tool, not affiliated with or endorsed by Amazon. Amazon is a trademark of Amazon.com, Inc. or its affiliates.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20used%20the%20ACOS%20Reality%20Check%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free Listing Text Checker for Amazon India | YAE Digital</title>
+<meta name="description" content="Paste your Amazon India title, bullets, description and search terms. Get a pass, warn or fail list with character and byte counts. Free, runs in your browser.">
+<link rel="canonical" href="https://yaedigital.com/tools/listing-text-checker/index.html">
+<meta property="og:title" content="Free Listing Text Checker for Amazon India | YAE Digital">
+<meta property="og:description" content="Paste your Amazon India title, bullets, description and search terms. Get a pass, warn or fail list with character and byte counts. Free, runs in your browser.">
+<meta property="og:url" content="https://yaedigital.com/tools/listing-text-checker/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css"><link rel="stylesheet" href="/css/fx.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">Listing Text Checker</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your text never leaves your browser</span>
+  </div>
+
+  <section class="intro">
+    <h1>Check your Amazon India listing text before Amazon does.</h1>
+    <p>Paste your title, bullets, description and search terms. You get a pass, warn or fail list, with the reason, the counts and the words you repeat. No AI, nothing sent anywhere.</p>
+  </section>
+
+  <section class="form" aria-labelledby="in-title">
+    <h2 id="in-title">Your listing text</h2>
+    <div class="actions">
+      <button class="button" id="sample" type="button">Try an example with problems</button>
+      <button class="button" id="sample-hindi" type="button">Try a Hindi example</button>
+      <button class="button quiet" id="clear" type="button">Clear all</button>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="brand">Brand name <span class="hint">(its special characters are allowed in the title)</span></label>
+        <input id="brand" type="text" autocomplete="off" maxlength="200">
+      </div>
+    </div>
+    <div class="field">
+      <label for="title">Title (item name)</label>
+      <textarea id="title" rows="2" maxlength="2000" spellcheck="false"></textarea>
+      <span class="live" id="live-title" aria-live="polite"></span>
+    </div>
+    <div class="field">
+      <label for="highlights">Item Highlights <span class="hint">(optional, the extra line Amazon added beside the item name)</span></label>
+      <textarea id="highlights" rows="2" maxlength="2000" spellcheck="false"></textarea>
+      <span class="live" id="live-highlights" aria-live="polite"></span>
+    </div>
+    <div class="field">
+      <span class="label" id="bl">Bullet points <span class="hint">(up to five, one per box)</span></span>
+      <textarea id="b1" rows="2" maxlength="3000" aria-label="Bullet 1" spellcheck="false"></textarea>
+      <textarea id="b2" rows="2" maxlength="3000" aria-label="Bullet 2" spellcheck="false"></textarea>
+      <textarea id="b3" rows="2" maxlength="3000" aria-label="Bullet 3" spellcheck="false"></textarea>
+      <textarea id="b4" rows="2" maxlength="3000" aria-label="Bullet 4" spellcheck="false"></textarea>
+      <textarea id="b5" rows="2" maxlength="3000" aria-label="Bullet 5" spellcheck="false"></textarea>
+    </div>
+    <div class="field">
+      <label for="description">Product description</label>
+      <textarea id="description" rows="4" maxlength="20000" spellcheck="false"></textarea>
+    </div>
+    <div class="field">
+      <label for="backend">Backend search terms <span class="hint">(generic keywords)</span></label>
+      <textarea id="backend" rows="2" maxlength="5000" spellcheck="false"></textarea>
+      <span class="live" id="live-backend" aria-live="polite"></span>
+    </div>
+    <details class="more">
+      <summary>Limits and your own words to avoid</summary>
+      <p class="hint">Limits differ by category, so change any of these to match your category's style guide in Seller Central.</p>
+      <div class="row">
+        <div class="field"><label for="lim-title">Title limit (characters)</label><input id="lim-title" type="number" min="1" inputmode="numeric" value="75"></div>
+        <div class="field"><label for="lim-highlights">Item Highlights limit</label><input id="lim-highlights" type="number" min="1" inputmode="numeric" value="125"></div>
+        <div class="field"><label for="lim-bullet">Each bullet limit (characters)</label><input id="lim-bullet" type="number" min="1" inputmode="numeric" value="256"></div>
+        <div class="field"><label for="lim-description">Description limit (characters)</label><input id="lim-description" type="number" min="1" inputmode="numeric" value="2000"></div>
+        <div class="field"><label for="lim-backend">Search terms limit (bytes)</label><input id="lim-backend" type="number" min="1" inputmode="numeric" value="200"></div>
+      </div>
+      <div class="actions"><button class="button quiet" id="lim-reset" type="button">Reset limits</button></div>
+      <div class="field">
+        <label for="avoid">Words to avoid <span class="hint">(optional, separate with commas or new lines)</span></label>
+        <textarea id="avoid" rows="2" maxlength="2000" spellcheck="false"></textarea>
+      </div>
+    </details>
+  </section>
+
+  <section aria-labelledby="res-title">
+    <h2 id="res-title">Results</h2>
+    <p class="empty" id="empty">Paste a title, bullets, a description or search terms above. The list appears here as you type.</p>
+    <div id="results" hidden>
+      <p class="summary" id="summary" aria-live="polite"></p>
+      <div id="checks"></div>
+      <h3>Counts</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Counts table, scrolls sideways on small screens">
+        <table class="data">
+          <thead><tr><th scope="col">Field</th><th class="num" scope="col">Characters</th><th class="num" scope="col">Bytes (UTF-8)</th><th class="num" scope="col">Limit used</th><th scope="col">Status</th></tr></thead>
+          <tbody id="count-body"></tbody>
+        </table>
+      </div>
+      <p class="fine">Characters count letters, spaces and symbols. Bytes matter for search terms: a Hindi letter is 3 bytes, an English letter is 1.</p>
+      <div id="repeats-wrap">
+        <h3>Words used three or more times across title, bullets and description</h3>
+        <ul class="chips" id="repeats"></ul>
+      </div>
+    </div>
+    <p class="fine"><b>Your category's rules can differ.</b> Check your category's style guide in Seller Central. Rules change, so treat this as a first pass, not Amazon's decision.</p>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want us to fix this?</h2>
+    <p>YAE Digital will go through your listings with you and mark what to change. The audit is free. We reply within one working day.</p>
+    <a class="button" href="https://wa.me/919185028110?text=Hi%2C%20I%20used%20the%20Listing%20Text%20Checker%20on%20yaedigital.com%20and%20want%20a%20free%20audit" target="_blank" rel="noopener">Get a free listing audit on WhatsApp</a>
+  </section>
+
+  <section class="notes" aria-labelledby="method-title">
+    <div>
+      <h2 id="method-title">How we worked this out</h2>
+      <ul>
+        <li><b>Length</b> is the count of characters, spaces included. A Hindi or other-script letter counts as one character.</li>
+        <li><b>Bytes</b> are the UTF-8 size of the text. The search-terms limit is in bytes.</li>
+        <li><b>Repeated words</b>: each word is counted, ignoring a, an, the, of, and, or, for, in, on, with, to, from and similar. A title fails when one word appears three or more times.</li>
+        <li><b>Banned characters</b> are found after taking out the brand name you typed.</li>
+        <li><b>Risky words</b> are matched as whole words against a short list of ours plus your own list.</li>
+        <li><b>Search-term repeats</b> compare each word with the title and brand.</li>
+        <li>Each line is tagged <b>Amazon rule</b> (stated on an Amazon page we read) or <b>Good practice</b> (our advice). A <b>check this</b> tag means we could not confirm the figure for India on an Amazon help page. Confirm it in your category's style guide.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 id="faq-title">FAQ</h2>
+      <h3>Is my text sent anywhere?</h3>
+      <p>No. The checks run in your browser and the page's security policy blocks it from sending data. Nothing is saved.</p>
+      <h3>Why 75 characters for the title?</h3>
+      <p>Amazon.in announced that item names in all categories except media must be 75 characters or fewer, including spaces, from 27 July 2026. It added Item Highlights for 125 more characters. Older listings may still show the long form. Change the limit box if your category differs. We checked this on 1 December 2026.</p>
+      <h3>My brand has a ! or $ in it. Is that allowed?</h3>
+      <p>Amazon's rule says the banned characters are allowed when they are part of the brand name. Type your brand in the brand box and the checker ignores it there.</p>
+      <h3>Why are search terms counted in bytes?</h3>
+      <p>Amazon sets the search-terms limit in bytes, not characters. Text in Hindi or other scripts uses more bytes per letter, so a short Hindi phrase can use up the limit fast.</p>
+      <h3>Does a pass mean Amazon will accept it?</h3>
+      <p>No. Category rules, brand rules and claims checks sit beyond this tool. It catches the common slips.</p>
+      <h3>What do I do next?</h3>
+      <p>Fix the fails first, then the warns. Or let us do it.</p>
+    </div>
+  </section>
+
+  <section class="sources" id="sources" aria-labelledby="src-title">
+    <h2 id="src-title">Where these rules come from</h2>
+    <p class="section-note">Checked on 1 December 2026, on Amazon's own pages. Amazon.in forum posts show only a relative date such as "2 years ago". Where we could not confirm something for India, the note says so.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Sources table, scrolls sideways on small screens">
+      <table class="data">
+        <thead><tr><th scope="col">Rule used</th><th scope="col">Source</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><td>Item name 75 characters or fewer, spaces included, all categories except media, from 27 July 2026. Item Highlights adds 125.</td>
+            <td><a href="https://sellercentral.amazon.in/seller-forums/discussions/t/cd6a14da-a5c7-4f62-b886-7ead97407b3c" rel="noopener">Amazon.in Seller Forums: Updates to improve your product titles begin on July 27</a></td>
+            <td>Posted by News_Amazon, shown as "6 months ago". The post does not say if the brand name counts. We count it.</td></tr>
+          <tr><td>Item Highlights only when the item name is 75 characters or fewer; 75 + 125 = 200.</td>
+            <td><a href="https://developer-docs.amazon/sp-api/docs/submit-modular-titles" rel="noopener">Amazon Selling Partner API docs: Submit modular titles</a></td>
+            <td>Examples use the US marketplace, so check how it works in your Amazon.in account.</td></tr>
+          <tr><td>Title: no word more than twice (articles, prepositions, conjunctions exempt). Not allowed unless part of the brand name: ! $ ? _ { } ^ ¬ ¦</td>
+            <td><a href="https://sellercentral.amazon.in/seller-forums/discussions/t/6cae8579-d09f-484d-98ca-a2b057c175a2" rel="noopener">Amazon.in Seller Forums: New product title requirements effective from January 21, 2025</a></td>
+            <td>Effective 21 January 2025. The same post gives the older 200-character limit. Amazon says limits can differ by category and store.</td></tr>
+          <tr><td>Search terms: separate words with spaces, no punctuation needed, do not repeat words, do not repeat the title or brand.</td>
+            <td><a href="https://sellercentral.amazon.in/seller-forums/discussions/t/93c61d8c-5c4d-43bf-9b5a-6b3e48213aa2" rel="noopener">Amazon.in Seller Forums: Quick Tip: Search Terms</a> (Amazon moderator)</td>
+            <td>No date shown. The same post says 250 bytes.</td></tr>
+          <tr><td>Search terms limit in bytes. We default to 200.</td>
+            <td><a href="https://sellercentral.amazon.in/seller-forums/discussions/t/c37e5f13-6743-4260-8451-4b67e44a143a" rel="noopener">Amazon.in Seller Forums: Character limit for search terms / generic keywords</a> (200 bytes) and <a href="https://sellercentral.amazon.in/seller-forums/discussions/t/8e1ad5d2-5d5f-4086-bda3-735505e23bb1" rel="noopener">amazon generic keywords 250 or 500 ???</a> (249 bytes)</td>
+            <td>Amazon staff replies, both "2 years ago", disagree. We use the lowest, 200. Change the limit box to match your account.</td></tr>
+          <tr><td>Bullets: up to five, 256 characters each (can vary by category).</td>
+            <td><a href="https://sellercentral.amazon.in/seller-forums/discussions/t/5de5712a-24e0-4071-8cae-7302864a6d04" rel="noopener">Amazon.in Seller Forums: What are the Rules and Guidelines of Bullet Points?</a></td>
+            <td>The 256 line is a seller quoting older Amazon help text; Amazon staff only linked the Bullet points help page. Check your category's style guide.</td></tr>
+          <tr><td>Description 2,000 characters.</td>
+            <td>No Amazon page found for India.</td>
+            <td>Shown with a "check this" tag. It is our default, not a confirmed Amazon.in limit.</td></tr>
+          <tr><td>Bullets total under 1,000 characters; risky-word list; ALL CAPS, brand first, emojis, full stops, repeated words in bullets.</td>
+            <td>Our own advice, not an Amazon rule.</td>
+            <td>Labelled "Good practice" on every line.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="more-title">
+    <h2 id="more-title">More from YAE Digital</h2>
+    <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/audit.html">Free audit</a></p>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my text sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The checks run in your browser and the page's security policy blocks it from sending data. Nothing is saved."}}, {"@type": "Question", "name": "Why 75 characters for the title?", "acceptedAnswer": {"@type": "Answer", "text": "Amazon.in announced that item names in all categories except media must be 75 characters or fewer, including spaces, from 27 July 2026. It added Item Highlights for 125 more characters. Older listings may still show the long form. Change the limit box if your category differs. We checked this on 1 December 2026."}}, {"@type": "Question", "name": "My brand has a ! or $ in it. Is that allowed?", "acceptedAnswer": {"@type": "Answer", "text": "Amazon's rule says the banned characters are allowed when they are part of the brand name. Type your brand in the brand box and the checker ignores it there."}}, {"@type": "Question", "name": "Why are search terms counted in bytes?", "acceptedAnswer": {"@type": "Answer", "text": "Amazon sets the search-terms limit in bytes, not characters. Text in Hindi or other scripts uses more bytes per letter, so a short Hindi phrase can use up the limit fast."}}, {"@type": "Question", "name": "Does a pass mean Amazon will accept it?", "acceptedAnswer": {"@type": "Answer", "text": "No. Category rules, brand rules and claims checks sit beyond this tool. It catches the common slips."}}, {"@type": "Question", "name": "What do I do next?", "acceptedAnswer": {"@type": "Answer", "text": "Fix the fails first, then the warns. Or let us do it."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your text stays on your device.</b> It is read inside this page, and its security policy blocks it from sending data anywhere. There is no account and no analytics.</p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>.</p>
+    <p class="fine">Independent tool, not affiliated with or endorsed by Amazon. Amazon is a trademark of Amazon.com, Inc. or its affiliates.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20used%20the%20Listing%20Text%20Checker%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
