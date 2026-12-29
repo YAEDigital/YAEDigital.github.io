@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Free Marketplace Readiness Check | YAE Digital</title>
+<meta name="description" content="Free 3-minute check: is your brand ready to sell on Amazon, Blinkit, Zepto and Meesho? Get a score for each platform and a to-do list in priority order.">
+<link rel="canonical" href="https://yaedigital.com/tools/marketplace-readiness/index.html">
+<meta property="og:title" content="Free Marketplace Readiness Check | YAE Digital">
+<meta property="og:description" content="Free 3-minute check: a score for Amazon, Blinkit, Zepto and Meesho, and a to-do list in priority order.">
+<meta property="og:url" content="https://yaedigital.com/tools/marketplace-readiness/index.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="/js/js-flag.js"></script>
+<link rel="stylesheet" href="/_astro/mode.CLzjYYcU.css"><link rel="stylesheet" href="/css/fx.css">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/site-bridge.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"> <div class="container header-in"> <a class="logo" href="/index.html" aria-label="YAE Digital Services, home"> <img src="/img/yae-logo.svg" alt="YAE" width="89" height="30"> </a> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>Menu</button> <nav class="nav" id="site-nav" aria-label="Main" data-nav> <ul> <li><a href="/work.html">Work</a></li><li class="has-sub"> <a href="/services/marketplaces.html">Marketplaces</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-marketplaces" aria-label="Show Marketplaces pages" data-sub-btn></button> <ul class="sub" id="sub-marketplaces"> <li><a href="/services/marketplaces.html">All marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/flipkart.html">Flipkart</a></li><li><a href="/services/myntra.html">Myntra</a></li><li><a href="/services/nykaa.html">Nykaa</a></li><li><a href="/services/meesho.html">Meesho</a></li><li><a href="/services/ajio.html">Ajio</a></li><li><a href="/services/jiomart.html">JioMart</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li> </ul> </li><li class="has-sub"> <a href="/services/quick-commerce.html">Quick commerce</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-quick-commerce" aria-label="Show Quick commerce pages" data-sub-btn></button> <ul class="sub" id="sub-quick-commerce"> <li><a href="/services/quick-commerce.html">All quick commerce</a></li><li><a href="/services/blinkit.html">Blinkit</a></li><li><a href="/services/zepto.html">Zepto</a></li><li><a href="/services/instamart.html">Swiggy Instamart</a></li> </ul> </li><li class="has-sub"> <a href="/services/digital-marketing.html">Digital marketing</a> <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-digital-marketing" aria-label="Show Digital marketing pages" data-sub-btn></button> <ul class="sub" id="sub-digital-marketing"> <li><a href="/services/digital-marketing.html">All digital marketing</a></li><li><a href="/services/amazon-ads.html">Amazon Ads</a></li><li><a href="/services/meta-ads.html">Meta Ads</a></li><li><a href="/services/google-ads.html">Google Ads</a></li><li><a href="/services/shopify-store.html">Shopify store</a></li> </ul> </li><li><a href="/tools/index.html" aria-current="page">Free tools</a></li><li><a href="/about.html">About</a></li> <li class="divider" role="separator" aria-hidden="true"></li> <li><a class="chip software" href="/software-automation.html">Software &amp; Automation</a></li> <li><a class="btn small" href="/audit.html">Free audit</a></li> </ul> </nav> </div> <script src="/js/nav.js" defer></script> </header>
+<main class="page" id="main">
+
+  <div class="tool-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/tools/index.html">Free tools</a></li><li><span aria-current="page">Marketplace Readiness Check</span></li></ol></nav>
+    <span class="private-badge">Free &middot; your answers never leave your browser</span>
+  </div>
+
+  <section id="quiz">
+    <h1>Is your brand ready to sell on Amazon, Blinkit, Zepto and Meesho?</h1>
+    <p class="lead">Answer <span id="qCount">15</span> quick questions (about 3 minutes). You get a readiness score for each platform and a to-do list, with the most important fixes first.</p>
+    <p class="fine">Your answers stay in your browser. Nothing is saved or sent anywhere.</p>
+
+    <h2>Your product category</h2>
+    <fieldset class="card" id="catBox">
+      <legend>What do you mainly sell?</legend>
+      <p class="help">Some categories need extra licences, so we add a few questions for them.</p>
+      <div class="opts" id="catOpts"></div>
+    </fieldset>
+
+    <div id="groups"></div>
+    <noscript><p class="card">This checker needs JavaScript turned on.</p></noscript>
+  </section>
+
+  <section id="results" hidden>
+    <h1 id="resTitle">Your readiness results</h1>
+    <p class="lead" id="resLead"></p>
+    <div class="scores" id="scores"></div>
+
+    <h2 id="todoHead">Your to-do list</h2>
+    <ol class="todo" id="todo"></ol>
+
+    <div class="cta">
+      <h2 id="ctaTitle">Want us to fix this?</h2>
+      <p id="ctaText"></p>
+      <div class="actions">
+        <a class="button" id="waBtn" href="https://wa.me/919185028110?text=Hi%2C%20I%20took%20the%20Marketplace%20Readiness%20Check%20on%20yaedigital.com%20and%20want%20a%20free%20audit" target="_blank" rel="noopener">Get a free audit on WhatsApp</a>
+        <button type="button" class="button ghost" id="editBtn">Change my answers</button>
+        <button type="button" class="button ghost" id="printBtn">Save as PDF</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="faq-title">
+    <div>
+      <h2 id="faq-title">FAQ</h2>
+      <h3>Is my data sent anywhere?</h3>
+      <p>No. The check runs in your browser and its security policy blocks it from sending anything out. Your answers are not saved and there is no account or analytics.</p>
+      <h3>What do the scores mean?</h3>
+      <p>Each platform gets a score out of 100. Items a platform needs count three times as much as items that only help. "Ready to apply" means no must-fix items and a score of 85 or more. "Almost there" means two or fewer must-fix items and a score of 50 or more.</p>
+      <h3>Are the platform rules here official?</h3>
+      <p>No. This is general guidance and platform rules change, so check each seller portal before you apply. It is not legal or tax advice.</p>
+      <h3>Can you do the onboarding for me?</h3>
+      <p>For Blinkit and Zepto we handle applications, documents and category approvals. For other marketplaces, ask us on WhatsApp and we will tell you what each one needs.</p>
+      <h3>What if I score low?</h3>
+      <p>Work down the to-do list from the top: the first items unlock the most platforms. Or send us your scores and we will show you the fastest route.</p>
+      
+    </div>
+    <div>
+      <h2>How we worked this out</h2>
+      <p>Every question is marked as <b>required</b> (3 points), <b>helpful</b> (1 point) or <b>not scored</b> for each platform. A platform's score is the points you earned divided by the points possible, as a percentage. Only "Yes" earns points. "No" and "Not sure" earn none.</p>
+      <p>A required item you did not answer "Yes" to is a must-fix item for that platform. The to-do list puts items that block the most platforms first.</p>
+      <p class="fine">Planning guide, not a legal, tax or account check.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="more-title">
+    <h2 id="more-title">More from YAE Digital</h2>
+    <p><a class="button" href="/tools/index.html">More free tools</a> <a class="button" href="/audit.html">Free audit</a></p>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The check runs in your browser and its security policy blocks it from sending anything out. Your answers are not saved and there is no account or analytics."}}, {"@type": "Question", "name": "What do the scores mean?", "acceptedAnswer": {"@type": "Answer", "text": "Each platform gets a score out of 100. Items a platform needs count three times as much as items that only help. \"Ready to apply\" means no must-fix items and a score of 85 or more. \"Almost there\" means two or fewer must-fix items and a score of 50 or more."}}, {"@type": "Question", "name": "Are the platform rules here official?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is general guidance and platform rules change, so check each seller portal before you apply. It is not legal or tax advice."}}, {"@type": "Question", "name": "Can you do the onboarding for me?", "acceptedAnswer": {"@type": "Answer", "text": "For Blinkit and Zepto we handle applications, documents and category approvals. For other marketplaces, ask us on WhatsApp and we will tell you what each one needs."}}, {"@type": "Question", "name": "What if I score low?", "acceptedAnswer": {"@type": "Answer", "text": "Work down the to-do list from the top: the first items unlock the most platforms. Or send us your scores and we will show you the fastest route."}}]}</script>
+
+  <footer class="foot">
+    <p><b>Your answers stay on your device.</b> They are read inside this page, and its security policy blocks it from sending data anywhere. There is no account and no analytics.</p>
+    <p>This check is general guidance based on publicly available seller information. Marketplace requirements change often and differ by category and seller type, so confirm the details on each platform's seller portal before you apply. Not legal or tax advice.</p>
+    <p>Built by Faihan Shaikh at <a href="/index.html">YAE Digital</a>.</p>
+    <p class="fine">Independent tool, not affiliated with or endorsed by Amazon, Blinkit, Zepto or Meesho.</p>
+  </footer>
+
+</main>
+<footer class="site-footer"> <div class="container"> <div class="foot-grid"> <div class="foot-brand"> <img src="/img/yae-logo-white.svg" alt="YAE Digital Services" width="89" height="30" loading="lazy"> <p>WhatsApp: <a href="https://wa.me/919185028110">+91 91850 28110</a></p> <p><a href="mailto:hello@yaedigital.com">hello@yaedigital.com</a></p> <p>Pune, Maharashtra</p> <p class="foot-social"><a href="https://www.instagram.com/yae_digitalservices/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61595611559834" rel="noopener">Facebook</a></p> </div> <div> <h2>Services</h2> <ul><li><a href="/services/marketplaces.html">Marketplaces</a></li><li><a href="/services/amazon.html">Amazon</a></li><li><a href="/services/quick-commerce.html">Quick commerce</a></li><li><a href="/services/digital-marketing.html">Digital marketing</a></li><li><a href="/software-automation.html">Software &amp; Automation</a></li></ul> </div><div> <h2>Company</h2> <ul><li><a href="/work.html">Work</a></li><li><a href="/about.html">About</a></li><li><a href="/insights.html">Insights</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/audit.html">Free audit</a></li><li><a href="/faq.html">FAQ</a></li></ul> </div><div> <h2>Industries</h2> <ul><li><a href="/industries/jewellery.html">Jewellery</a></li><li><a href="/industries/ethnic-wear.html">Ethnic wear</a></li><li><a href="/industries/bags-leather.html">Bags and leather</a></li><li><a href="/industries/skincare-cosmetics.html">Skincare and cosmetics</a></li></ul> </div><div> <h2>Free tools</h2> <ul><li><a href="/tools/index.html">All free tools</a></li><li><a href="/tools/acos-reality-check/index.html">ACOS Reality Check</a></li><li><a href="/tools/margin-reality-check/index.html">Margin Reality Check</a></li><li><a href="/tools/marketplace-readiness/index.html">Readiness Check</a></li><li><a href="/tools/quick-commerce-margin/index.html">Quick-commerce margin</a></li><li><a href="/tools/marketplace-profit-calculator/index.html">Marketplace profit</a></li><li><a href="/tools/ad-budget-planner/index.html">Ad budget planner</a></li><li><a href="/tools/listing-text-checker/index.html">Listing text checker</a></li></ul> </div><div> <h2>Legal</h2> <ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li></ul> </div> </div> <p class="foot-legal">YAE Digital Services is a division of YAE Trading Private Limited, Pune.</p> </div> </footer>
+<a class="wa-float" href="https://wa.me/919185028110?text=Hi%20YAE%20Digital%2C%20I%20took%20the%20Marketplace%20Readiness%20Check%20and%20have%20a%20question." aria-label="WhatsApp us"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg> <span>WhatsApp us</span> </a>
+<div class="bar" id="bar" role="region" aria-label="Progress">
+  <div class="bar-in">
+    <div class="progress">
+      <div class="progress-text" id="progText">0 of 15 answered</div>
+      <div class="track"><div class="fill" id="progFill"></div></div>
+    </div>
+    <button type="button" class="button primary" id="seeBtn" disabled>See my results</button>
+  </div>
+</div>
+<script src="src/app.js"></script>
+</body>
+</html>

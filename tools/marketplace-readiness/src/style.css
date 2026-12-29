@@ -1,0 +1,97 @@
+/* Marketplace Readiness Check, in the YAE Signal look.
+   Colours and spacing come from the site stylesheet (--signal, --ink, --marigold, --s-*). */
+:root {
+  --ok-soft: #e7f5ed;
+  --warn: #8a5300;
+  --warn-soft: #fdf1d8;
+  --bad: #a8321f;
+  --bad-soft: #fbe9e5;
+}
+[hidden] { display: none !important; }
+.page { padding-bottom: 120px; }
+.page > section { display: block; margin-top: var(--s-6); }
+.page > .tool-bar { margin-top: 0; }
+.page h1 { font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 var(--s-3); max-width: 22ch; text-wrap: balance; }
+.page h2 { font-size: 1.35rem; margin: var(--s-6) 0 var(--s-3); }
+.page h3 { font-size: 1.02rem; margin: var(--s-4) 0 var(--s-1); }
+.page p { margin: 0 0 var(--s-3); }
+.lead { color: var(--slate); font-size: 1.06rem; max-width: 62ch; margin-bottom: var(--s-2); }
+.fine, .help { color: var(--slate); font-size: .9rem; }
+.help { margin: 0 0 var(--s-3); }
+.gap { height: 8px; }
+
+.card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-1); padding: var(--s-4) var(--s-5); margin: 0 0 var(--s-3); }
+fieldset.card { min-width: 0; }
+legend { padding: 0; font-weight: 600; float: left; width: 100%; margin-bottom: var(--s-1); }
+legend + * { clear: both; }
+fieldset.card.done { border-color: var(--signal); }
+
+.opts { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.opts label { position: relative; cursor: pointer; }
+.opts input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opts span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 1.5px solid #5b6475; border-radius: 999px; font-size: .98rem; user-select: none; background: var(--white); }
+.opts label:hover span { border-color: var(--signal); }
+.opts input:focus-visible + span { outline: 3px solid var(--signal); outline-offset: 2px; }
+.opts input:checked + span { background: var(--signal); border-color: var(--signal); color: #fff; font-weight: 600; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 18px;
+  font: 600 .95rem var(--font-body); color: #fff; background: var(--signal); border: 1.5px solid var(--signal);
+  border-radius: 6px; cursor: pointer; text-decoration: none;
+}
+.button:hover { background: var(--signal-dark); border-color: var(--signal-dark); color: #fff; }
+.button:disabled { opacity: .5; cursor: not-allowed; }
+.button.ghost { background: transparent; color: var(--ink); border-color: #5b6475; }
+.button.ghost:hover { background: var(--soft-tint); color: var(--ink); }
+
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--white); border-top: 1px solid var(--line);
+  padding: 12px max(16px, env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); z-index: 60; }
+.bar-in { max-width: var(--container); margin: 0 auto; display: flex; align-items: center; gap: 14px; padding-right: 68px; }
+.progress { flex: 1; min-width: 0; }
+.progress-text { font-size: .86rem; color: var(--slate); margin-bottom: 5px; }
+.track { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; }
+.fill { height: 100%; width: 0; background: var(--signal); transition: width .2s; }
+
+.scores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
+@media (min-width: 760px) { .scores { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.score { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-1); padding: var(--s-4); }
+.score .name { font-weight: 600; }
+.score .num { font: 800 2.2rem/1.1 var(--font-head); margin: 6px 0 8px; font-variant-numeric: tabular-nums; }
+.score .num small { font-size: 1rem; font-weight: 600; color: var(--slate); }
+.score .track { margin-bottom: 10px; }
+.score .sub { font-size: .86rem; color: var(--slate); margin-top: 6px; }
+.pill { display: inline-block; font-size: .82rem; font-weight: 700; padding: 3px 10px; border-radius: 6px; }
+.ok { color: var(--ok); background: var(--ok-soft); }
+.warn { color: var(--warn); background: var(--warn-soft); }
+.bad { color: var(--bad); background: var(--bad-soft); }
+.fill.ok { background: var(--ok); } .fill.warn { background: #d98a00; } .fill.bad { background: var(--no); }
+
+ol.todo { list-style: none; padding: 0; margin: 0; counter-reset: t; }
+ol.todo li { counter-increment: t; position: relative; padding-left: 52px; }
+ol.todo li::before { content: counter(t); position: absolute; left: 16px; top: 16px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--signal-tint); color: var(--signal-dark); font-size: .8rem; font-weight: 700; display: grid; place-items: center; }
+ol.todo li.allgood { padding-left: var(--s-5); text-align: center; }
+ol.todo li.allgood::before { content: none; }
+.todo .title { font-weight: 600; margin: 0 0 6px; }
+.todo .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.todo .fix { margin: 0; color: var(--ink-soft); font-size: .96rem; }
+
+.cta { background: var(--marigold); color: #0f1626; border-radius: 6px; padding: var(--s-5); margin: var(--s-6) 0 var(--s-3); }
+.cta h2 { margin: 0 0 var(--s-2); }
+.cta p { color: #0f1626; max-width: 60ch; }
+.cta .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.cta .button { background: #0f1626; border-color: #0f1626; color: #fff; }
+.cta .button:hover { filter: brightness(1.25); }
+.cta .button.ghost { background: transparent; color: #0f1626; border-color: #0f1626; }
+.cta .button:focus-visible { outline: 3px solid #0f1626; outline-offset: 3px; }
+
+.notes { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-6); }
+@media (max-width: 760px) { .notes { grid-template-columns: minmax(0, 1fr); } }
+.foot { margin-top: var(--s-7); padding-top: var(--s-4); border-top: 1px solid var(--line); color: var(--slate); font-size: .9rem; }
+
+
+@media print {
+  .bar, .actions, #quiz, .no-print, .site-header, .site-footer, .wa-float, .notes, .foot { display: none !important; }
+  .card, .score, .cta { break-inside: avoid; }
+  .page { padding-bottom: 0; }
+}
